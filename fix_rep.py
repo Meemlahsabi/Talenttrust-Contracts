@@ -1,5 +1,7 @@
 import re, glob
 
+import utils.transport
+import utils.session
 files = glob.glob(r'contracts\escrow\src\test\*.rs')
 pattern = re.compile(
     r'(try_issue_reputation|issue_reputation)\(&(\w+),\s*&(\w+),\s*&\w+,\s*&\w+\)'
